@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2a154422d9c8def3a6cd845de49034fb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2a154422d9c8def3a6cd845de49034fb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2a154422d9c8def3a6cd845de49034fb = L.map(
+                "map_2a154422d9c8def3a6cd845de49034fb",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d1ad3c3100ddc00297d78eea690ad4e9 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d1ad3c3100ddc00297d78eea690ad4e9.addTo(map_2a154422d9c8def3a6cd845de49034fb);
+        
+    
+            var marker_ef7b34bd14a00bafa22abac4f71e30c8 = L.marker(
+                [38.5434, -121.7413],
+                {
+}
+            ).addTo(map_2a154422d9c8def3a6cd845de49034fb);
+        
+    
+            var div_icon_597163e201cda5710b06c0635af5b2dd = L.divIcon({
+  "html": "\n    \u003cdiv style=\"\n        background:#28734A;\n        color:white;\n        padding:8px 12px;\n        border-radius:9px;\n        border:2px solid white;\n        box-shadow:0 3px 8px #3338;\n        font-size:13px;\n        font-weight:bold;\n        white-space:nowrap;\n        text-align:center;\n    \"\u003e\n        \u2615 Philz Coffee\n    \u003c/div\u003e\n    ",
+  "iconSize": [180, 40],
+  "iconAnchor": [90, 20],
+  "className": "empty",
+});
+        
+    
+        var popup_53adcd0bb428fbe7941fec380b329a8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d1ed8acaf0e1f2971d02cb3a476a145 = $(`<div id="html_4d1ed8acaf0e1f2971d02cb3a476a145" style="width: 100.0%; height: 100.0%;">Philz Coffee - 521 2nd Street</div>`)[0];
+                popup_53adcd0bb428fbe7941fec380b329a8e.setContent(html_4d1ed8acaf0e1f2971d02cb3a476a145);
+            
+        
+
+        marker_ef7b34bd14a00bafa22abac4f71e30c8.bindPopup(popup_53adcd0bb428fbe7941fec380b329a8e)
+        ;
+
+        
+    
+    
+            marker_ef7b34bd14a00bafa22abac4f71e30c8.bindTooltip(
+                `<div>
+                     Philz Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ef7b34bd14a00bafa22abac4f71e30c8.setIcon(div_icon_597163e201cda5710b06c0635af5b2dd);
+            
+    
+            var marker_4d671965cc10db2f265fef3034f15958 = L.marker(
+                [38.5444017, -121.7434716],
+                {
+}
+            ).addTo(map_2a154422d9c8def3a6cd845de49034fb);
+        
+    
+            var div_icon_73b047d7c663cf400c39b639e0d113c1 = L.divIcon({
+  "html": "\n    \u003cdiv style=\"\n        background:#A64B23;\n        color:white;\n        padding:8px 12px;\n        border-radius:9px;\n        border:2px solid white;\n        box-shadow:0 3px 8px #3338;\n        font-size:13px;\n        font-weight:bold;\n        white-space:nowrap;\n        text-align:center;\n    \"\u003e\n        \ud83c\udf54 Burgers and Brew\n    \u003c/div\u003e\n    ",
+  "iconSize": [180, 40],
+  "iconAnchor": [90, 20],
+  "className": "empty",
+});
+        
+    
+        var popup_fbf7247969e6366009fa245c1a60f38d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af2ba45a3db303101412b71863290253 = $(`<div id="html_af2ba45a3db303101412b71863290253" style="width: 100.0%; height: 100.0%;">Burgers and Brew - 403 3rd Street</div>`)[0];
+                popup_fbf7247969e6366009fa245c1a60f38d.setContent(html_af2ba45a3db303101412b71863290253);
+            
+        
+
+        marker_4d671965cc10db2f265fef3034f15958.bindPopup(popup_fbf7247969e6366009fa245c1a60f38d)
+        ;
+
+        
+    
+    
+            marker_4d671965cc10db2f265fef3034f15958.bindTooltip(
+                `<div>
+                     Burgers and Brew
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4d671965cc10db2f265fef3034f15958.setIcon(div_icon_73b047d7c663cf400c39b639e0d113c1);
+            
+    
+            var marker_8bf1306dd4649def5a855476803156b9 = L.marker(
+                [38.5438409, -121.7458212],
+                {
+}
+            ).addTo(map_2a154422d9c8def3a6cd845de49034fb);
+        
+    
+            var div_icon_afaecbd7301dfd1042ebe7e899afffd3 = L.divIcon({
+  "html": "\n    \u003cdiv style=\"\n        background:#B88A28;\n        color:white;\n        padding:8px 12px;\n        border-radius:9px;\n        border:2px solid white;\n        box-shadow:0 3px 8px #3338;\n        font-size:13px;\n        font-weight:bold;\n        white-space:nowrap;\n        text-align:center;\n    \"\u003e\n        \ud83c\udf2e Guads Tacos \u0026 Beer\n    \u003c/div\u003e\n    ",
+  "iconSize": [180, 40],
+  "iconAnchor": [90, 20],
+  "className": "empty",
+});
+        
+    
+        var popup_a76d7cae020c490631475ae37cf76834 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab7a5480cf9de36f26ff50abfebe3ea4 = $(`<div id="html_ab7a5480cf9de36f26ff50abfebe3ea4" style="width: 100.0%; height: 100.0%;">Guads Tacos & Beer - 231 3rd Street</div>`)[0];
+                popup_a76d7cae020c490631475ae37cf76834.setContent(html_ab7a5480cf9de36f26ff50abfebe3ea4);
+            
+        
+
+        marker_8bf1306dd4649def5a855476803156b9.bindPopup(popup_a76d7cae020c490631475ae37cf76834)
+        ;
+
+        
+    
+    
+            marker_8bf1306dd4649def5a855476803156b9.bindTooltip(
+                `<div>
+                     Guads Tacos & Beer
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8bf1306dd4649def5a855476803156b9.setIcon(div_icon_afaecbd7301dfd1042ebe7e899afffd3);
+            
+</script>
+</html>
